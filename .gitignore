@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packet captures and exported traffic data
+*.pcap
+*.pcapng
+*.cap
+*.csv
+packetscope_capture_*.csv
+captures/
+exports/
+pcaps/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Security and sensitive files
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key

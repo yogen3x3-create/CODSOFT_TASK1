@@ -1,0 +1,4 @@
+scapy>=2.6.0
+streamlit>=1.37.0
+pandas>=2.2.0
+plotly>=5.20.0
